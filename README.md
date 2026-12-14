@@ -22,7 +22,7 @@ Currently open to Junior Backend Developer roles and internship opportunities.
 
 ## 📂 Featured Projects
 
-### Min-Ila — Moving & Logistics Platform
+### [Min-Ila — Moving & Logistics Platform](https://github.com/nourjlelati1031-star/min-ela-backend)
 
 A collaborative bootcamp project focused on simplifying moving, transportation, box rental, and temporary storage services.
 
@@ -36,7 +36,7 @@ A collaborative bootcamp project focused on simplifying moving, transportation, 
 - Implemented database migrations and automated tests.
 - Collaborated on frontend integration, troubleshooting, and project restructuring.
 
-### TripMate — Travel & Tourism Platform
+### [TripMate — Travel & Tourism Platform]
 
 A graduation team project supporting flight reservations, hotel bookings, car rentals, and restaurant reservations.
 
