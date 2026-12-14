@@ -9,30 +9,16 @@ Currently open to Junior Backend Developer roles and internship opportunities.
 ## 🛠️ Technical Skills
 
 **Programming Languages**
-- JavaScript
-- TypeScript
-- SQL
+- JavaScript - TypeScript - SQL
 
 **Backend Development**
-- Node.js
-- Express.js
-- NestJS
-- RESTful APIs
+- Node.js - Express.js - NestJS - RESTful APIs
 
 **Databases & ORM**
-- PostgreSQL
-- MongoDB
-- MySQL
-- TypeORM
-- Mongoose
-- Redis
+- PostgreSQL - MongoDB - MySQL - TypeORM - Mongoose - Redis
 
 **Tools & Technologies**
-- Git & GitHub
-- Postman
-- Swagger / OpenAPI
-- Vitest
-- VS Code
+- Git & GitHub - Postman - Swagger / OpenAPI - Vitest - VS Code
 
 ## 📂 Featured Projects
 
