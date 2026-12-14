@@ -28,13 +28,11 @@ A collaborative bootcamp project focused on simplifying moving, transportation, 
 
 **Tech Stack:** NestJS, TypeScript, PostgreSQL, TypeORM, Redis.
 
-**My contributions:**
-- Developed geography, service catalog, and order management features.
-- Implemented progressive order drafts and business validation rules.
-- Integrated geographic coverage validation and OSRM-based routing.
-- Contributed to pricing and quote integration within order workflows.
-- Implemented database migrations and automated tests.
-- Collaborated on frontend integration, troubleshooting, and project restructuring.
+**My Contributions:**
+
+Contributed to backend development as part of a multidisciplinary team.
+
+[View my Pull Requests and contributions](https://github.com/Min-Ila/min-ela-backend/pulls?q=is%3Apr+author%3Anourjlelati1031-star)
 
 ### [TripMate — Travel & Tourism Platform]
 
